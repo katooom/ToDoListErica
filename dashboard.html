@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard - ToDo App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="header-left">
+      <button id="menuBtn" class="icon-btn">☰</button>
+    </div>
+    <div class="header-center">
+      <img src="images/logo.png" class="logo" alt="Logo" />
+    </div>
+    <div class="header-right">
+      <button id="searchBtn" class="icon-btn">🔍</button>
+    </div>
+  </header>
+
+  <div id="overlay" class="overlay hidden"></div>
+
+  <nav id="sideMenu" class="side-menu hidden">
+    <h3>Menu</h3>
+    <button id="completedBtn" class="menu-item">✅ Completed</button>
+    <button id="trashBtn" class="menu-item">🗑️ Trash</button>
+    <button id="logoutBtn" class="menu-item logout">🚪 Logout</button>
+  </nav>
+
+  <div id="searchPopup" class="popup hidden">
+    <input type="text" id="searchBar" placeholder="Search tasks..." />
+    <button id="closeSearch" class="close-btn">✖</button>
+  </div>
+
+  <div id="completedPopup" class="popup hidden">
+    <h3>Completed Tasks</h3>
+    <ul id="completedList"></ul>
+    <div class="popup-buttons">
+      <button id="clearCompleted">Clear</button>
+      <button id="backCompleted">Back</button>
+    </div>
+  </div>
+
+  <div id="trashPopup" class="popup hidden">
+    <h3>Trash</h3>
+    <ul id="trashList"></ul>
+    <div class="popup-buttons">
+      <button id="recoverTasks">Recover</button>
+      <button id="clearTrash">Clear</button>
+      <button id="backTrash">Back</button>
+    </div>
+  </div>
+
+  <main class="main">
+    <div class="add-container">
+      <input type="text" id="taskInput" placeholder="Enter a new task..." />
+      <button id="addBtn" class="add-btn">+</button>
+    </div>
+    <ul id="taskList" class="task-list"></ul>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
